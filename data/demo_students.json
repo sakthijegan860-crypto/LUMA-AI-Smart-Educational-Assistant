@@ -1,0 +1,968 @@
+{
+  "active_student_id": "stu_sakthi",
+  "students": {
+    "stu_sakthi": {
+      "student_id": "stu_sakthi",
+      "name": "Sakthi",
+      "email": "sakthi@luma.edu",
+      "program": "B.Tech AI & Data Science",
+      "semester": "Semester 5",
+      "avatar_initials": "SA",
+      "bio": "Focused on mastering Python architecture, Machine Learning generalization, and Calculus fundamentals.",
+      "created_at": "2026-12-06T09:00:00",
+      "settings": {
+        "daily_goal_minutes": 45,
+        "preferred_difficulty": "Adaptive",
+        "reduced_motion": false,
+        "keyboard_shortcuts": true,
+        "show_hints": true
+      },
+      "completed_topics": [
+        "Python::Variables and Data Types",
+        "Python::Control Flow",
+        "Python::Functions",
+        "Python::Lists and Dictionaries",
+        "Data Science::Data Analysis",
+        "Web Development::HTML and CSS"
+      ],
+      "completed_resources": [
+        "RES-PY-01-TUT",
+        "RES-PY-03-TUT",
+        "RES-PY-04-REV",
+        "RES-DS-07-TUT",
+        "RES-WD-17-TUT"
+      ],
+      "active_topic_key": "Data Science::Machine Learning",
+      "daily_activity": {
+        "2026-12-21": {
+          "minutes": 35,
+          "actions": 2
+        },
+        "2026-12-22": {
+          "minutes": 45,
+          "actions": 3
+        },
+        "2026-12-23": {
+          "minutes": 50,
+          "actions": 2
+        },
+        "2026-12-24": {
+          "minutes": 40,
+          "actions": 3
+        },
+        "2026-12-25": {
+          "minutes": 55,
+          "actions": 4
+        },
+        "2026-12-26": {
+          "minutes": 30,
+          "actions": 2
+        }
+      },
+      "quiz_history": [
+        {
+          "attempt_id": "att_sakthi_01",
+          "timestamp": "2026-12-21T10:15:00",
+          "subject": "Python",
+          "topic": "Variables and Data Types",
+          "difficulty": "Easy",
+          "total_questions": 4,
+          "correct_count": 4,
+          "score_pct": 100.0,
+          "duration_seconds": 95,
+          "question_results": [
+            {
+              "question_id": "Q-PY-VAR-01",
+              "topic_key": "Python::Variables and Data Types",
+              "is_correct": true
+            },
+            {
+              "question_id": "Q-PY-VAR-04",
+              "topic_key": "Python::Variables and Data Types",
+              "is_correct": true
+            },
+            {
+              "question_id": "Q-PY-VAR-02",
+              "topic_key": "Python::Variables and Data Types",
+              "is_correct": true
+            },
+            {
+              "question_id": "Q-PY-VAR-03",
+              "topic_key": "Python::Variables and Data Types",
+              "is_correct": true
+            }
+          ]
+        },
+        {
+          "attempt_id": "att_sakthi_02",
+          "timestamp": "2026-12-22T14:30:00",
+          "subject": "Python",
+          "topic": "Functions",
+          "difficulty": "Medium",
+          "total_questions": 4,
+          "correct_count": 3,
+          "score_pct": 75.0,
+          "duration_seconds": 140,
+          "question_results": [
+            {
+              "question_id": "Q-PY-FUN-01",
+              "topic_key": "Python::Functions",
+              "is_correct": true
+            },
+            {
+              "question_id": "Q-PY-FUN-02",
+              "topic_key": "Python::Functions",
+              "is_correct": true
+            },
+            {
+              "question_id": "Q-PY-FUN-04",
+              "topic_key": "Python::Functions",
+              "is_correct": true
+            },
+            {
+              "question_id": "Q-PY-FUN-03",
+              "topic_key": "Python::Functions",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "attempt_id": "att_sakthi_03",
+          "timestamp": "2026-12-23T17:10:00",
+          "subject": "Mathematics",
+          "topic": "Calculus",
+          "difficulty": "Medium",
+          "total_questions": 4,
+          "correct_count": 2,
+          "score_pct": 50.0,
+          "duration_seconds": 185,
+          "question_results": [
+            {
+              "question_id": "Q-MA-CAL-01",
+              "topic_key": "Mathematics::Calculus",
+              "is_correct": true
+            },
+            {
+              "question_id": "Q-MA-CAL-02",
+              "topic_key": "Mathematics::Calculus",
+              "is_correct": true
+            },
+            {
+              "question_id": "Q-MA-CAL-03",
+              "topic_key": "Mathematics::Calculus",
+              "is_correct": false
+            },
+            {
+              "question_id": "Q-MA-CAL-04",
+              "topic_key": "Mathematics::Calculus",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "attempt_id": "att_sakthi_04",
+          "timestamp": "2026-12-24T11:45:00",
+          "subject": "Data Science",
+          "topic": "Machine Learning",
+          "difficulty": "Medium",
+          "total_questions": 4,
+          "correct_count": 2,
+          "score_pct": 50.0,
+          "duration_seconds": 160,
+          "question_results": [
+            {
+              "question_id": "Q-DS-ML-01",
+              "topic_key": "Data Science::Machine Learning",
+              "is_correct": true
+            },
+            {
+              "question_id": "Q-DS-ML-02",
+              "topic_key": "Data Science::Machine Learning",
+              "is_correct": false
+            },
+            {
+              "question_id": "Q-DS-ML-03",
+              "topic_key": "Data Science::Machine Learning",
+              "is_correct": false
+            },
+            {
+              "question_id": "Q-DS-ML-04",
+              "topic_key": "Data Science::Machine Learning",
+              "is_correct": true
+            }
+          ]
+        },
+        {
+          "attempt_id": "att_sakthi_05",
+          "timestamp": "2026-12-25T18:20:00",
+          "subject": "Web Development",
+          "topic": "HTML and CSS",
+          "difficulty": "Medium",
+          "total_questions": 4,
+          "correct_count": 3,
+          "score_pct": 75.0,
+          "duration_seconds": 120,
+          "question_results": [
+            {
+              "question_id": "Q-WD-HTM-01",
+              "topic_key": "Web Development::HTML and CSS",
+              "is_correct": true
+            },
+            {
+              "question_id": "Q-WD-HTM-02",
+              "topic_key": "Web Development::HTML and CSS",
+              "is_correct": true
+            },
+            {
+              "question_id": "Q-WD-HTM-03",
+              "topic_key": "Web Development::HTML and CSS",
+              "is_correct": false
+            },
+            {
+              "question_id": "Q-WD-HTM-04",
+              "topic_key": "Web Development::HTML and CSS",
+              "is_correct": true
+            }
+          ]
+        },
+        {
+          "attempt_id": "att_sakthi_06",
+          "timestamp": "2026-12-26T09:40:00",
+          "subject": "Python",
+          "topic": "Lists and Dictionaries",
+          "difficulty": "Hard",
+          "total_questions": 4,
+          "correct_count": 4,
+          "score_pct": 100.0,
+          "duration_seconds": 130,
+          "question_results": [
+            {
+              "question_id": "Q-PY-LST-01",
+              "topic_key": "Python::Lists and Dictionaries",
+              "is_correct": true
+            },
+            {
+              "question_id": "Q-PY-LST-02",
+              "topic_key": "Python::Lists and Dictionaries",
+              "is_correct": true
+            },
+            {
+              "question_id": "Q-PY-LST-03",
+              "topic_key": "Python::Lists and Dictionaries",
+              "is_correct": true
+            },
+            {
+              "question_id": "Q-PY-LST-04",
+              "topic_key": "Python::Lists and Dictionaries",
+              "is_correct": true
+            }
+          ]
+        }
+      ],
+      "tutor_history": [],
+      "study_plan": {
+        "generated_at": "2026-12-26T19:15:37",
+        "days": [
+          {
+            "day_number": 1,
+            "date": "2026-12-26",
+            "day_label": "Today",
+            "subject": "Data Science",
+            "topic": "Visualization",
+            "topic_key": "Data Science::Visualization",
+            "priority": "High Priority (Weak Area)",
+            "duration_minutes": 45,
+            "tasks": [
+              {
+                "task_id": "day1_lesson",
+                "kind": "Lesson",
+                "title": "Study Visualization concepts & worked example",
+                "duration_minutes": 18,
+                "completed": false
+              },
+              {
+                "task_id": "day1_practice",
+                "kind": "Practice",
+                "title": "Solve exercise: Selecting the Right Chart Type",
+                "duration_minutes": 11,
+                "completed": false
+              },
+              {
+                "task_id": "day1_revision",
+                "kind": "Revision",
+                "title": "Spaced revision: Data Analysis (Data Science)",
+                "duration_minutes": 7,
+                "completed": false
+              },
+              {
+                "task_id": "day1_quiz",
+                "kind": "Daily Quiz",
+                "title": "Complete 4-question adaptive quiz on Visualization",
+                "duration_minutes": 9,
+                "completed": false
+              }
+            ]
+          },
+          {
+            "day_number": 2,
+            "date": "2026-12-27",
+            "day_label": "Tomorrow",
+            "subject": "Data Science",
+            "topic": "Statistics",
+            "topic_key": "Data Science::Statistics",
+            "priority": "High Priority (Weak Area)",
+            "duration_minutes": 45,
+            "tasks": [
+              {
+                "task_id": "day2_lesson",
+                "kind": "Lesson",
+                "title": "Study Statistics concepts & worked example",
+                "duration_minutes": 18,
+                "completed": false
+              },
+              {
+                "task_id": "day2_practice",
+                "kind": "Practice",
+                "title": "Solve exercise: Mean vs. Median with an Outlier",
+                "duration_minutes": 11,
+                "completed": false
+              },
+              {
+                "task_id": "day2_revision",
+                "kind": "Revision",
+                "title": "Spaced revision: Functions (Python)",
+                "duration_minutes": 7,
+                "completed": false
+              },
+              {
+                "task_id": "day2_quiz",
+                "kind": "Daily Quiz",
+                "title": "Complete 4-question adaptive quiz on Statistics",
+                "duration_minutes": 9,
+                "completed": false
+              }
+            ]
+          },
+          {
+            "day_number": 3,
+            "date": "2026-12-28",
+            "day_label": "Monday",
+            "subject": "Data Science",
+            "topic": "Machine Learning",
+            "topic_key": "Data Science::Machine Learning",
+            "priority": "High Priority (Weak Area)",
+            "duration_minutes": 45,
+            "tasks": [
+              {
+                "task_id": "day3_lesson",
+                "kind": "Lesson",
+                "title": "Study Machine Learning concepts & worked example",
+                "duration_minutes": 18,
+                "completed": false
+              },
+              {
+                "task_id": "day3_practice",
+                "kind": "Practice",
+                "title": "Solve exercise: Diagnosing Overfitting",
+                "duration_minutes": 11,
+                "completed": false
+              },
+              {
+                "task_id": "day3_revision",
+                "kind": "Revision",
+                "title": "Spaced revision: HTML and CSS (Web Development)",
+                "duration_minutes": 7,
+                "completed": false
+              },
+              {
+                "task_id": "day3_quiz",
+                "kind": "Daily Quiz",
+                "title": "Complete 4-question adaptive quiz on Machine Learning",
+                "duration_minutes": 9,
+                "completed": false
+              }
+            ]
+          },
+          {
+            "day_number": 4,
+            "date": "2026-12-29",
+            "day_label": "Tuesday",
+            "subject": "Data Science",
+            "topic": "Deep Learning",
+            "topic_key": "Data Science::Deep Learning",
+            "priority": "High Priority (Weak Area)",
+            "duration_minutes": 45,
+            "tasks": [
+              {
+                "task_id": "day4_lesson",
+                "kind": "Lesson",
+                "title": "Study Deep Learning concepts & worked example",
+                "duration_minutes": 18,
+                "completed": false
+              },
+              {
+                "task_id": "day4_practice",
+                "kind": "Practice",
+                "title": "Solve exercise: Why Non-Linear Activations Matter",
+                "duration_minutes": 11,
+                "completed": false
+              },
+              {
+                "task_id": "day4_revision",
+                "kind": "Revision",
+                "title": "Spaced revision: Control Flow (Python)",
+                "duration_minutes": 7,
+                "completed": false
+              },
+              {
+                "task_id": "day4_quiz",
+                "kind": "Daily Quiz",
+                "title": "Complete 4-question adaptive quiz on Deep Learning",
+                "duration_minutes": 9,
+                "completed": false
+              }
+            ]
+          },
+          {
+            "day_number": 5,
+            "date": "2026-12-30",
+            "day_label": "Wednesday",
+            "subject": "Mathematics",
+            "topic": "Algebra",
+            "topic_key": "Mathematics::Algebra",
+            "priority": "High Priority (Weak Area)",
+            "duration_minutes": 45,
+            "tasks": [
+              {
+                "task_id": "day5_lesson",
+                "kind": "Lesson",
+                "title": "Study Algebra concepts & worked example",
+                "duration_minutes": 18,
+                "completed": false
+              },
+              {
+                "task_id": "day5_practice",
+                "kind": "Practice",
+                "title": "Solve exercise: Logarithm Simplification",
+                "duration_minutes": 11,
+                "completed": false
+              },
+              {
+                "task_id": "day5_revision",
+                "kind": "Revision",
+                "title": "Spaced revision: Lists and Dictionaries (Python)",
+                "duration_minutes": 7,
+                "completed": false
+              },
+              {
+                "task_id": "day5_quiz",
+                "kind": "Daily Quiz",
+                "title": "Complete 4-question adaptive quiz on Algebra",
+                "duration_minutes": 9,
+                "completed": false
+              }
+            ]
+          },
+          {
+            "day_number": 6,
+            "date": "2026-12-31",
+            "day_label": "Thursday",
+            "subject": "Mathematics",
+            "topic": "Calculus",
+            "topic_key": "Mathematics::Calculus",
+            "priority": "High Priority (Weak Area)",
+            "duration_minutes": 45,
+            "tasks": [
+              {
+                "task_id": "day6_lesson",
+                "kind": "Lesson",
+                "title": "Study Calculus concepts & worked example",
+                "duration_minutes": 18,
+                "completed": false
+              },
+              {
+                "task_id": "day6_practice",
+                "kind": "Practice",
+                "title": "Solve exercise: Chain Rule Practice",
+                "duration_minutes": 11,
+                "completed": false
+              },
+              {
+                "task_id": "day6_revision",
+                "kind": "Revision",
+                "title": "Spaced revision: Variables and Data Types (Python)",
+                "duration_minutes": 7,
+                "completed": false
+              },
+              {
+                "task_id": "day6_quiz",
+                "kind": "Daily Quiz",
+                "title": "Complete 4-question adaptive quiz on Calculus",
+                "duration_minutes": 9,
+                "completed": false
+              }
+            ]
+          },
+          {
+            "day_number": 7,
+            "date": "2027-01-01",
+            "day_label": "Friday",
+            "subject": "Mathematics",
+            "topic": "Statistics",
+            "topic_key": "Mathematics::Statistics",
+            "priority": "High Priority (Weak Area)",
+            "duration_minutes": 45,
+            "tasks": [
+              {
+                "task_id": "day7_lesson",
+                "kind": "Lesson",
+                "title": "Study Statistics concepts & worked example",
+                "duration_minutes": 18,
+                "completed": false
+              },
+              {
+                "task_id": "day7_practice",
+                "kind": "Practice",
+                "title": "Solve exercise: Empirical Rule Bounds",
+                "duration_minutes": 11,
+                "completed": false
+              },
+              {
+                "task_id": "day7_revision",
+                "kind": "Revision",
+                "title": "Spaced revision: Data Analysis (Data Science)",
+                "duration_minutes": 7,
+                "completed": false
+              },
+              {
+                "task_id": "day7_quiz",
+                "kind": "Daily Quiz",
+                "title": "Complete 4-question adaptive quiz on Statistics",
+                "duration_minutes": 9,
+                "completed": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "stu_ananya": {
+      "student_id": "stu_ananya",
+      "name": "Ananya Rao",
+      "email": "ananya.rao@luma.edu",
+      "program": "B.Tech Computer Science",
+      "semester": "Semester 5",
+      "avatar_initials": "AR",
+      "bio": "Strong quantitative background; sharpening React and Node.js backend skills.",
+      "created_at": "2026-12-01T10:00:00",
+      "settings": {
+        "daily_goal_minutes": 60,
+        "preferred_difficulty": "Adaptive",
+        "reduced_motion": false,
+        "keyboard_shortcuts": true,
+        "show_hints": true
+      },
+      "completed_topics": [
+        "Python::Variables and Data Types",
+        "Python::Control Flow",
+        "Python::Functions",
+        "Mathematics::Algebra",
+        "Mathematics::Calculus",
+        "Mathematics::Linear Algebra",
+        "Mathematics::Probability",
+        "Data Science::Statistics",
+        "Data Science::Machine Learning"
+      ],
+      "completed_resources": [
+        "RES-MA-13-TUT",
+        "RES-DS-10-EXM"
+      ],
+      "active_topic_key": "Web Development::React",
+      "daily_activity": {
+        "2026-12-23": {
+          "minutes": 60,
+          "actions": 4
+        },
+        "2026-12-24": {
+          "minutes": 45,
+          "actions": 2
+        },
+        "2026-12-25": {
+          "minutes": 50,
+          "actions": 3
+        },
+        "2026-12-26": {
+          "minutes": 40,
+          "actions": 2
+        }
+      },
+      "quiz_history": [
+        {
+          "attempt_id": "att_ananya_01",
+          "timestamp": "2026-12-23T11:00:00",
+          "subject": "Mathematics",
+          "topic": "Calculus",
+          "difficulty": "Hard",
+          "total_questions": 4,
+          "correct_count": 4,
+          "score_pct": 100.0,
+          "duration_seconds": 110,
+          "question_results": [
+            {
+              "question_id": "Q-MA-CAL-03",
+              "topic_key": "Mathematics::Calculus",
+              "is_correct": true
+            }
+          ]
+        },
+        {
+          "attempt_id": "att_ananya_02",
+          "timestamp": "2026-12-24T15:00:00",
+          "subject": "Data Science",
+          "topic": "Machine Learning",
+          "difficulty": "Hard",
+          "total_questions": 4,
+          "correct_count": 3,
+          "score_pct": 75.0,
+          "duration_seconds": 125,
+          "question_results": [
+            {
+              "question_id": "Q-DS-ML-03",
+              "topic_key": "Data Science::Machine Learning",
+              "is_correct": true
+            }
+          ]
+        },
+        {
+          "attempt_id": "att_ananya_03",
+          "timestamp": "2026-12-25T16:40:00",
+          "subject": "Web Development",
+          "topic": "React",
+          "difficulty": "Easy",
+          "total_questions": 4,
+          "correct_count": 2,
+          "score_pct": 50.0,
+          "duration_seconds": 170,
+          "question_results": [
+            {
+              "question_id": "Q-WD-RCT-03",
+              "topic_key": "Web Development::React",
+              "is_correct": false
+            }
+          ]
+        }
+      ],
+      "tutor_history": [],
+      "study_plan": {
+        "generated_at": "",
+        "days": []
+      }
+    },
+    "stu_rohan": {
+      "student_id": "stu_rohan",
+      "name": "Rohan Verma",
+      "email": "rohan.v@luma.edu",
+      "program": "B.Sc Data Analytics",
+      "semester": "Semester 4",
+      "avatar_initials": "RV",
+      "bio": "Web builder transitioning into Python and Statistical Modeling.",
+      "created_at": "2026-12-08T12:00:00",
+      "settings": {
+        "daily_goal_minutes": 30,
+        "preferred_difficulty": "Adaptive",
+        "reduced_motion": false,
+        "keyboard_shortcuts": true,
+        "show_hints": true
+      },
+      "completed_topics": [
+        "Web Development::HTML and CSS",
+        "Web Development::JavaScript",
+        "Web Development::React",
+        "Web Development::Node.js",
+        "Python::Variables and Data Types"
+      ],
+      "completed_resources": [
+        "RES-WD-18-TUT",
+        "RES-WD-19-PRC"
+      ],
+      "active_topic_key": "Mathematics::Probability",
+      "daily_activity": {
+        "2026-12-22": {
+          "minutes": 25,
+          "actions": 2
+        },
+        "2026-12-25": {
+          "minutes": 35,
+          "actions": 2
+        }
+      },
+      "quiz_history": [
+        {
+          "attempt_id": "att_rohan_01",
+          "timestamp": "2026-12-22T10:00:00",
+          "subject": "Web Development",
+          "topic": "JavaScript",
+          "difficulty": "Hard",
+          "total_questions": 4,
+          "correct_count": 4,
+          "score_pct": 100.0,
+          "duration_seconds": 90,
+          "question_results": [
+            {
+              "question_id": "Q-WD-JS-03",
+              "topic_key": "Web Development::JavaScript",
+              "is_correct": true
+            }
+          ]
+        },
+        {
+          "attempt_id": "att_rohan_02",
+          "timestamp": "2026-12-24T19:00:00",
+          "subject": "Python",
+          "topic": "Object-Oriented Programming",
+          "difficulty": "Medium",
+          "total_questions": 4,
+          "correct_count": 2,
+          "score_pct": 50.0,
+          "duration_seconds": 150,
+          "question_results": [
+            {
+              "question_id": "Q-PY-OOP-03",
+              "topic_key": "Python::Object-Oriented Programming",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "attempt_id": "att_rohan_03",
+          "timestamp": "2026-12-25T18:10:00",
+          "subject": "Mathematics",
+          "topic": "Probability",
+          "difficulty": "Easy",
+          "total_questions": 4,
+          "correct_count": 1,
+          "score_pct": 25.0,
+          "duration_seconds": 195,
+          "question_results": [
+            {
+              "question_id": "Q-MA-PRB-03",
+              "topic_key": "Mathematics::Probability",
+              "is_correct": false
+            }
+          ]
+        }
+      ],
+      "tutor_history": [],
+      "study_plan": {
+        "generated_at": "",
+        "days": []
+      }
+    },
+    "stu_meera": {
+      "student_id": "stu_meera",
+      "name": "Meera Nair",
+      "email": "meera.nair@luma.edu",
+      "program": "B.Tech AI & Robotics",
+      "semester": "Semester 6",
+      "avatar_initials": "MN",
+      "bio": "Consistent top performer preparing for ML research internships.",
+      "created_at": "2026-11-26T08:00:00",
+      "settings": {
+        "daily_goal_minutes": 60,
+        "preferred_difficulty": "Adaptive",
+        "reduced_motion": false,
+        "keyboard_shortcuts": true,
+        "show_hints": true
+      },
+      "completed_topics": [
+        "Python::Variables and Data Types",
+        "Python::Control Flow",
+        "Python::Functions",
+        "Python::Lists and Dictionaries",
+        "Python::File Handling",
+        "Python::Object-Oriented Programming",
+        "Data Science::Data Analysis",
+        "Data Science::Visualization",
+        "Data Science::Statistics",
+        "Data Science::Machine Learning",
+        "Mathematics::Linear Algebra",
+        "Web Development::Databases"
+      ],
+      "completed_resources": [
+        "RES-PY-06-EXM",
+        "RES-DS-11-TUT",
+        "RES-MA-15-ART"
+      ],
+      "active_topic_key": "Data Science::Deep Learning",
+      "daily_activity": {
+        "2026-12-20": {
+          "minutes": 50,
+          "actions": 3
+        },
+        "2026-12-21": {
+          "minutes": 65,
+          "actions": 4
+        },
+        "2026-12-22": {
+          "minutes": 45,
+          "actions": 2
+        },
+        "2026-12-23": {
+          "minutes": 70,
+          "actions": 5
+        },
+        "2026-12-24": {
+          "minutes": 55,
+          "actions": 3
+        },
+        "2026-12-25": {
+          "minutes": 60,
+          "actions": 4
+        },
+        "2026-12-26": {
+          "minutes": 45,
+          "actions": 3
+        }
+      },
+      "quiz_history": [
+        {
+          "attempt_id": "att_meera_01",
+          "timestamp": "2026-12-22T09:30:00",
+          "subject": "Python",
+          "topic": "Object-Oriented Programming",
+          "difficulty": "Hard",
+          "total_questions": 4,
+          "correct_count": 4,
+          "score_pct": 100.0,
+          "duration_seconds": 85,
+          "question_results": [
+            {
+              "question_id": "Q-PY-OOP-03",
+              "topic_key": "Python::Object-Oriented Programming",
+              "is_correct": true
+            }
+          ]
+        },
+        {
+          "attempt_id": "att_meera_02",
+          "timestamp": "2026-12-24T11:20:00",
+          "subject": "Data Science",
+          "topic": "Deep Learning",
+          "difficulty": "Medium",
+          "total_questions": 4,
+          "correct_count": 3,
+          "score_pct": 75.0,
+          "duration_seconds": 135,
+          "question_results": [
+            {
+              "question_id": "Q-DS-DL-03",
+              "topic_key": "Data Science::Deep Learning",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "attempt_id": "att_meera_03",
+          "timestamp": "2026-12-25T14:00:00",
+          "subject": "Mathematics",
+          "topic": "Linear Algebra",
+          "difficulty": "Hard",
+          "total_questions": 4,
+          "correct_count": 4,
+          "score_pct": 100.0,
+          "duration_seconds": 100,
+          "question_results": [
+            {
+              "question_id": "Q-MA-LIN-03",
+              "topic_key": "Mathematics::Linear Algebra",
+              "is_correct": true
+            }
+          ]
+        }
+      ],
+      "tutor_history": [],
+      "study_plan": {
+        "generated_at": "",
+        "days": []
+      }
+    },
+    "stu_vikram": {
+      "student_id": "stu_vikram",
+      "name": "Vikram Iyer",
+      "email": "vikram.i@luma.edu",
+      "program": "B.Tech Software Engineering",
+      "semester": "Semester 3",
+      "avatar_initials": "VI",
+      "bio": "Building core programming confidence and database fundamentals.",
+      "created_at": "2026-12-14T15:00:00",
+      "settings": {
+        "daily_goal_minutes": 30,
+        "preferred_difficulty": "Easy",
+        "reduced_motion": false,
+        "keyboard_shortcuts": true,
+        "show_hints": true
+      },
+      "completed_topics": [
+        "Python::Variables and Data Types",
+        "Web Development::HTML and CSS"
+      ],
+      "completed_resources": [
+        "RES-PY-01-REV"
+      ],
+      "active_topic_key": "Python::Control Flow",
+      "daily_activity": {
+        "2026-12-24": {
+          "minutes": 30,
+          "actions": 2
+        },
+        "2026-12-26": {
+          "minutes": 20,
+          "actions": 1
+        }
+      },
+      "quiz_history": [
+        {
+          "attempt_id": "att_vikram_01",
+          "timestamp": "2026-12-24T16:00:00",
+          "subject": "Python",
+          "topic": "Control Flow",
+          "difficulty": "Easy",
+          "total_questions": 4,
+          "correct_count": 2,
+          "score_pct": 50.0,
+          "duration_seconds": 160,
+          "question_results": [
+            {
+              "question_id": "Q-PY-CTL-03",
+              "topic_key": "Python::Control Flow",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "attempt_id": "att_vikram_02",
+          "timestamp": "2026-12-26T12:15:00",
+          "subject": "Web Development",
+          "topic": "Databases",
+          "difficulty": "Easy",
+          "total_questions": 4,
+          "correct_count": 3,
+          "score_pct": 75.0,
+          "duration_seconds": 140,
+          "question_results": [
+            {
+              "question_id": "Q-WD-DB-03",
+              "topic_key": "Web Development::Databases",
+              "is_correct": false
+            }
+          ]
+        }
+      ],
+      "tutor_history": [],
+      "study_plan": {
+        "generated_at": "",
+        "days": []
+      }
+    }
+  }
+}

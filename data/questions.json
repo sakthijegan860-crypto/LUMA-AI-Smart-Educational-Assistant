@@ -1,0 +1,1349 @@
+{
+  "version": "1.0.0",
+  "questions": [
+    {
+      "id": "Q-PY-VAR-01",
+      "subject": "Python",
+      "topic": "Variables and Data Types",
+      "topic_key": "Python::Variables and Data Types",
+      "difficulty": "Easy",
+      "question": "Which Python built-in function returns the data type of an object?",
+      "options": [
+        "typeof()",
+        "type()",
+        "dtype()",
+        "classof()"
+      ],
+      "correct_index": 1,
+      "explanation": "`type(obj)` returns the runtime class/type of any Python object."
+    },
+    {
+      "id": "Q-PY-VAR-02",
+      "subject": "Python",
+      "topic": "Variables and Data Types",
+      "topic_key": "Python::Variables and Data Types",
+      "difficulty": "Medium",
+      "question": "What is the output of `bool('False')` in Python?",
+      "options": [
+        "False",
+        "None",
+        "True",
+        "Raises ValueError"
+      ],
+      "correct_index": 2,
+      "explanation": "Any non-empty string is truthy in Python, even if its characters spell `'False'`."
+    },
+    {
+      "id": "Q-PY-VAR-03",
+      "subject": "Python",
+      "topic": "Variables and Data Types",
+      "topic_key": "Python::Variables and Data Types",
+      "difficulty": "Hard",
+      "question": "Why does `a = 'hi'; b = a; a += '!'` leave `b` unchanged as `'hi'`?",
+      "options": [
+        "Strings are mutable and copied on assignment",
+        "Strings are immutable, so `+=` rebinds `a` to a new string object",
+        "`b` holds a weak reference",
+        "Python prohibits string reassignment"
+      ],
+      "correct_index": 1,
+      "explanation": "Because `str` is immutable, `a += '!'` creates a new string `'hi!'` and rebinds `a`, leaving `b` bound to `'hi'`."
+    },
+    {
+      "id": "Q-PY-VAR-04",
+      "subject": "Python",
+      "topic": "Variables and Data Types",
+      "topic_key": "Python::Variables and Data Types",
+      "difficulty": "Easy",
+      "question": "What is the result type of `10 / 2` in Python 3?",
+      "options": [
+        "int",
+        "float",
+        "decimal",
+        "str"
+      ],
+      "correct_index": 1,
+      "explanation": "Single slash `/` always performs true division in Python 3, returning a `float` (`5.0`)."
+    },
+    {
+      "id": "Q-PY-CTL-01",
+      "subject": "Python",
+      "topic": "Control Flow",
+      "topic_key": "Python::Control Flow",
+      "difficulty": "Easy",
+      "question": "Which statement immediately terminates the innermost enclosing loop?",
+      "options": [
+        "continue",
+        "pass",
+        "break",
+        "exit"
+      ],
+      "correct_index": 2,
+      "explanation": "`break` exits the current `for` or `while` loop immediately, whereas `continue` skips to the next iteration."
+    },
+    {
+      "id": "Q-PY-CTL-02",
+      "subject": "Python",
+      "topic": "Control Flow",
+      "topic_key": "Python::Control Flow",
+      "difficulty": "Medium",
+      "question": "What does `range(2, 10, 3)` generate?",
+      "options": [
+        "[2, 5, 8]",
+        "[2, 5, 8, 10]",
+        "[3, 6, 9]",
+        "[2, 3, 4, 5, 6, 7, 8, 9]"
+      ],
+      "correct_index": 0,
+      "explanation": "`range(start=2, stop=10, step=3)` yields 2, 5, and 8 (stopping strictly before 10)."
+    },
+    {
+      "id": "Q-PY-CTL-03",
+      "subject": "Python",
+      "topic": "Control Flow",
+      "topic_key": "Python::Control Flow",
+      "difficulty": "Hard",
+      "question": "When does the `else` block attached to a `for` loop execute in Python?",
+      "options": [
+        "Only when `break` is executed inside the loop",
+        "Whenever the loop finishes normally without hitting `break`",
+        "Only if the iterable was empty",
+        "Never; `for...else` is a SyntaxError"
+      ],
+      "correct_index": 1,
+      "explanation": "A loop's `else` clause runs after the iterable is exhausted unless the loop was exited early via `break`."
+    },
+    {
+      "id": "Q-PY-CTL-04",
+      "subject": "Python",
+      "topic": "Control Flow",
+      "topic_key": "Python::Control Flow",
+      "difficulty": "Medium",
+      "question": "Which built-in pairs each element of an iterable with its index cleanly during a `for` loop?",
+      "options": [
+        "zip()",
+        "enumerate()",
+        "items()",
+        "index()"
+      ],
+      "correct_index": 1,
+      "explanation": "`enumerate(iterable, start=0)` yields `(index, element)` tuples."
+    },
+    {
+      "id": "Q-PY-FUN-01",
+      "subject": "Python",
+      "topic": "Functions",
+      "topic_key": "Python::Functions",
+      "difficulty": "Easy",
+      "question": "What value does a Python function return if it finishes without executing a `return` statement?",
+      "options": [
+        "0",
+        "False",
+        "None",
+        "Empty string ''"
+      ],
+      "correct_index": 2,
+      "explanation": "Functions without an explicit `return` value implicitly return `None`."
+    },
+    {
+      "id": "Q-PY-FUN-02",
+      "subject": "Python",
+      "topic": "Functions",
+      "topic_key": "Python::Functions",
+      "difficulty": "Medium",
+      "question": "Inside a function signature `def log(msg, *tags, **meta):`, what type is `tags`?",
+      "options": [
+        "dict",
+        "list",
+        "tuple",
+        "set"
+      ],
+      "correct_index": 2,
+      "explanation": "`*tags` collects extra positional arguments into a `tuple`, while `**meta` collects keyword arguments into a `dict`."
+    },
+    {
+      "id": "Q-PY-FUN-03",
+      "subject": "Python",
+      "topic": "Functions",
+      "topic_key": "Python::Functions",
+      "difficulty": "Hard",
+      "question": "Why is `def add_item(x, items=[]):` considered a Python anti-pattern?",
+      "options": [
+        "Lists cannot be passed to functions",
+        "The default list is created once at function definition time and shared across calls",
+        "It causes a RecursionError",
+        "Default arguments must be strings"
+      ],
+      "correct_index": 1,
+      "explanation": "Mutable default arguments persist across invocations. Use `items=None` and initialize `items = []` inside the function."
+    },
+    {
+      "id": "Q-PY-FUN-04",
+      "subject": "Python",
+      "topic": "Functions",
+      "topic_key": "Python::Functions",
+      "difficulty": "Medium",
+      "question": "In Python's LEGB scope rule, what does the 'E' stand for?",
+      "options": [
+        "External module",
+        "Enclosing function scope",
+        "Evaluated global",
+        "Exception scope"
+      ],
+      "correct_index": 1,
+      "explanation": "LEGB stands for Local, Enclosing (nested outer functions), Global (module), and Built-in."
+    },
+    {
+      "id": "Q-PY-LST-01",
+      "subject": "Python",
+      "topic": "Lists and Dictionaries",
+      "topic_key": "Python::Lists and Dictionaries",
+      "difficulty": "Easy",
+      "question": "Which key difference separates a Python `list` from a `tuple`?",
+      "options": [
+        "Lists store only numbers; tuples store only strings",
+        "Lists are mutable; tuples are immutable",
+        "Tuples support `.append()`; lists do not",
+        "Lists cannot contain duplicates"
+      ],
+      "correct_index": 1,
+      "explanation": "Lists can be modified in place (mutable), whereas tuples cannot be altered after creation (immutable)."
+    },
+    {
+      "id": "Q-PY-LST-02",
+      "subject": "Python",
+      "topic": "Lists and Dictionaries",
+      "topic_key": "Python::Lists and Dictionaries",
+      "difficulty": "Medium",
+      "question": "What happens if you call `d.get('missing', 0)` on a Python dictionary `d`?",
+      "options": [
+        "Raises KeyError",
+        "Inserts `'missing': 0` into `d`",
+        "Returns `0` without modifying `d`",
+        "Returns `None`"
+      ],
+      "correct_index": 2,
+      "explanation": "`.get(key, default)` safely returns the fallback value without raising `KeyError` or mutating the dictionary."
+    },
+    {
+      "id": "Q-PY-LST-03",
+      "subject": "Python",
+      "topic": "Lists and Dictionaries",
+      "topic_key": "Python::Lists and Dictionaries",
+      "difficulty": "Hard",
+      "question": "Which object can validly serve as a Python dictionary key?",
+      "options": [
+        "[1, 2]",
+        "{1, 2}",
+        "(1, 'Python')",
+        "{'a': 1}"
+      ],
+      "correct_index": 2,
+      "explanation": "Dictionary keys must be hashable. A tuple containing only immutable elements like `(1, 'Python')` is hashable, unlike lists, sets, or dicts."
+    },
+    {
+      "id": "Q-PY-LST-04",
+      "subject": "Python",
+      "topic": "Lists and Dictionaries",
+      "topic_key": "Python::Lists and Dictionaries",
+      "difficulty": "Medium",
+      "question": "What does `[x * x for x in range(4) if x % 2 == 1]` evaluate to?",
+      "options": [
+        "[0, 1, 4, 9]",
+        "[1, 9]",
+        "[1, 3]",
+        "[0, 4]"
+      ],
+      "correct_index": 1,
+      "explanation": "Odd values in `range(4)` are 1 and 3, whose squares are `[1, 9]`."
+    },
+    {
+      "id": "Q-PY-FIL-01",
+      "subject": "Python",
+      "topic": "File Handling",
+      "topic_key": "Python::File Handling",
+      "difficulty": "Easy",
+      "question": "Why is `with open('data.txt', 'r', encoding='utf-8') as f:` preferred over `f = open(...)`?",
+      "options": [
+        "It doubles disk read speed",
+        "It automatically closes the file even if an exception occurs",
+        "It converts text to JSON automatically",
+        "It creates parent folders automatically"
+      ],
+      "correct_index": 1,
+      "explanation": "The `with` context manager ensures deterministic cleanup and closes the file handle on block exit."
+    },
+    {
+      "id": "Q-PY-FIL-02",
+      "subject": "Python",
+      "topic": "File Handling",
+      "topic_key": "Python::File Handling",
+      "difficulty": "Medium",
+      "question": "Which `json` function serializes a Python dictionary directly into an open file object?",
+      "options": [
+        "json.dumps()",
+        "json.dump()",
+        "json.loads()",
+        "json.write()"
+      ],
+      "correct_index": 1,
+      "explanation": "`json.dump(obj, file_handle)` writes JSON directly to a file stream, whereas `json.dumps(obj)` returns a JSON string."
+    },
+    {
+      "id": "Q-PY-FIL-03",
+      "subject": "Python",
+      "topic": "File Handling",
+      "topic_key": "Python::File Handling",
+      "difficulty": "Hard",
+      "question": "What is the difference between opening a file in `'w'` mode versus `'a'` mode?",
+      "options": [
+        "`'w'` appends; `'a'` overwrites",
+        "`'w'` truncates existing content to zero length; `'a'` appends at the end",
+        "`'a'` only allows binary reads",
+        "There is no difference"
+      ],
+      "correct_index": 1,
+      "explanation": "`'w'` creates or truncates the file from byte 0, whereas `'a'` preserves existing bytes and writes at the end."
+    },
+    {
+      "id": "Q-PY-FIL-04",
+      "subject": "Python",
+      "topic": "File Handling",
+      "topic_key": "Python::File Handling",
+      "difficulty": "Easy",
+      "question": "Which standard library module provides object-oriented filesystem paths like `Path('data') / 'students.json'`?",
+      "options": [
+        "os.pathlib",
+        "pathlib",
+        "fileutil",
+        "shutil"
+      ],
+      "correct_index": 1,
+      "explanation": "`pathlib.Path` offers clean, cross-platform `/` path joining and `.open()`/`.read_text()` helpers."
+    },
+    {
+      "id": "Q-PY-OOP-01",
+      "subject": "Python",
+      "topic": "Object-Oriented Programming",
+      "topic_key": "Python::Object-Oriented Programming",
+      "difficulty": "Easy",
+      "question": "What is the purpose of `__init__` in a Python class?",
+      "options": [
+        "To destroy unused objects",
+        "To initialize a newly created instance's attributes",
+        "To import parent modules",
+        "To declare static constants only"
+      ],
+      "correct_index": 1,
+      "explanation": "`__init__(self, ...)` runs automatically right after instance creation to set initial state."
+    },
+    {
+      "id": "Q-PY-OOP-02",
+      "subject": "Python",
+      "topic": "Object-Oriented Programming",
+      "topic_key": "Python::Object-Oriented Programming",
+      "difficulty": "Medium",
+      "question": "Inside a subclass method, what does `super().__init__(name)` do?",
+      "options": [
+        "Creates a second independent object",
+        "Calls the parent class's `__init__` method",
+        "Deletes the child attribute",
+        "Converts the class into a singleton"
+      ],
+      "correct_index": 1,
+      "explanation": "`super()` delegates to the next class in the Method Resolution Order (MRO), typically the parent class."
+    },
+    {
+      "id": "Q-PY-OOP-03",
+      "subject": "Python",
+      "topic": "Object-Oriented Programming",
+      "topic_key": "Python::Object-Oriented Programming",
+      "difficulty": "Hard",
+      "question": "Which OOP principle allows different classes (`PDFReport`, `CSVReport`) to be processed uniformly via a shared `.export()` method?",
+      "options": [
+        "Encapsulation",
+        "Polymorphism",
+        "Composition",
+        "Serialization"
+      ],
+      "correct_index": 1,
+      "explanation": "Polymorphism lets callers invoke a common interface across distinct object types."
+    },
+    {
+      "id": "Q-PY-OOP-04",
+      "subject": "Python",
+      "topic": "Object-Oriented Programming",
+      "topic_key": "Python::Object-Oriented Programming",
+      "difficulty": "Medium",
+      "question": "What is the first parameter conventionally passed to Python instance methods?",
+      "options": [
+        "this",
+        "cls",
+        "self",
+        "obj"
+      ],
+      "correct_index": 2,
+      "explanation": "`self` references the specific instance on which the method was invoked."
+    },
+    {
+      "id": "Q-DS-ANA-01",
+      "subject": "Data Science",
+      "topic": "Data Analysis",
+      "topic_key": "Data Science::Data Analysis",
+      "difficulty": "Easy",
+      "question": "Which Pandas DataFrame method returns summary statistics (count, mean, std, quartiles) for numeric columns?",
+      "options": [
+        "df.summary()",
+        "df.describe()",
+        "df.stats()",
+        "df.head()"
+      ],
+      "correct_index": 1,
+      "explanation": "`df.describe()` computes descriptive statistics across numeric columns by default."
+    },
+    {
+      "id": "Q-DS-ANA-02",
+      "subject": "Data Science",
+      "topic": "Data Analysis",
+      "topic_key": "Data Science::Data Analysis",
+      "difficulty": "Medium",
+      "question": "How do you filter a Pandas DataFrame `df` for rows where `score >= 80` and `subject == 'Python'`?",
+      "options": [
+        "df[df['score'] >= 80 and df['subject'] == 'Python']",
+        "df[(df['score'] >= 80) & (df['subject'] == 'Python')]",
+        "df.where('score >= 80')",
+        "df.filter(score >= 80)"
+      ],
+      "correct_index": 1,
+      "explanation": "Pandas element-wise boolean filtering requires bitwise `&` with parentheses around each condition."
+    },
+    {
+      "id": "Q-DS-ANA-03",
+      "subject": "Data Science",
+      "topic": "Data Analysis",
+      "topic_key": "Data Science::Data Analysis",
+      "difficulty": "Hard",
+      "question": "Why are vectorized NumPy/Pandas operations dramatically faster than Python `for` loops over rows?",
+      "options": [
+        "NumPy skips floating-point precision",
+        "Operations execute in compiled C loops over contiguous typed memory buffers",
+        "Pandas uses GPU rendering automatically",
+        "Python `for` loops cannot iterate over floats"
+      ],
+      "correct_index": 1,
+      "explanation": "Vectorization eliminates Python bytecode dispatch and per-element type boxing by executing tight C loops on contiguous arrays."
+    },
+    {
+      "id": "Q-DS-ANA-04",
+      "subject": "Data Science",
+      "topic": "Data Analysis",
+      "topic_key": "Data Science::Data Analysis",
+      "difficulty": "Medium",
+      "question": "Which method computes group-level aggregates such as average score per subject in Pandas?",
+      "options": [
+        "df.pivot_agg()",
+        "df.groupby('subject')['score'].mean()",
+        "df.cluster('subject')",
+        "df.split('subject')"
+      ],
+      "correct_index": 1,
+      "explanation": "`groupby()` follows the split-apply-combine pattern to aggregate metrics per category."
+    },
+    {
+      "id": "Q-DS-VIS-01",
+      "subject": "Data Science",
+      "topic": "Visualization",
+      "topic_key": "Data Science::Visualization",
+      "difficulty": "Easy",
+      "question": "Which chart is most appropriate for displaying a student's quiz score trend over 12 consecutive weeks?",
+      "options": [
+        "Pie chart",
+        "Line chart",
+        "Treemap",
+        "Radar chart"
+      ],
+      "correct_index": 1,
+      "explanation": "Line charts clearly encode continuity and direction of change across ordered time intervals."
+    },
+    {
+      "id": "Q-DS-VIS-02",
+      "subject": "Data Science",
+      "topic": "Visualization",
+      "topic_key": "Data Science::Visualization",
+      "difficulty": "Medium",
+      "question": "Which chart best displays the median, quartiles (IQR), and potential outliers of exam scores across 4 subjects?",
+      "options": [
+        "Box plot",
+        "Pie chart",
+        "Stacked area chart",
+        "Donut chart"
+      ],
+      "correct_index": 0,
+      "explanation": "Box plots explicitly visualize the median, 25th/75th percentiles, whiskers, and outlier points."
+    },
+    {
+      "id": "Q-DS-VIS-03",
+      "subject": "Data Science",
+      "topic": "Visualization",
+      "topic_key": "Data Science::Visualization",
+      "difficulty": "Hard",
+      "question": "Why are pie charts discouraged when comparing 8 or more categories with similar values?",
+      "options": [
+        "Angles and areas are harder for human perception to compare accurately than aligned bar lengths",
+        "Pie charts cannot represent percentages",
+        "Plotly does not support pie charts",
+        "Pie charts require logarithmic axes"
+      ],
+      "correct_index": 0,
+      "explanation": "Perceptual studies show humans judge positions along a common scale (bar charts) far more accurately than slice angles."
+    },
+    {
+      "id": "Q-DS-VIS-04",
+      "subject": "Data Science",
+      "topic": "Visualization",
+      "topic_key": "Data Science::Visualization",
+      "difficulty": "Easy",
+      "question": "Which Plotly Express function creates an interactive scatter plot?",
+      "options": [
+        "px.dots()",
+        "px.scatter()",
+        "px.points()",
+        "px.corr()"
+      ],
+      "correct_index": 1,
+      "explanation": "`plotly.express.scatter(df, x=..., y=...)` builds an interactive scatter figure."
+    },
+    {
+      "id": "Q-DS-STA-01",
+      "subject": "Data Science",
+      "topic": "Statistics",
+      "topic_key": "Data Science::Statistics",
+      "difficulty": "Easy",
+      "question": "Which measure of central tendency is most resistant to extreme outlier values?",
+      "options": [
+        "Mean",
+        "Median",
+        "Range",
+        "Sum"
+      ],
+      "correct_index": 1,
+      "explanation": "The median depends only on the middle rank(s) and is unaffected by extreme magnitudes at the tails."
+    },
+    {
+      "id": "Q-DS-STA-02",
+      "subject": "Data Science",
+      "topic": "Statistics",
+      "topic_key": "Data Science::Statistics",
+      "difficulty": "Medium",
+      "question": "What does a z-score of `+2.0` indicate for a data point?",
+      "options": [
+        "The value is 2% above the median",
+        "The value lies 2 standard deviations above the mean",
+        "The p-value is 0.02",
+        "The variance equals 2"
+      ],
+      "correct_index": 1,
+      "explanation": "$z = (x - \\mu) / \\sigma$ measures how many standard deviations a value is from the mean."
+    },
+    {
+      "id": "Q-DS-STA-03",
+      "subject": "Data Science",
+      "topic": "Statistics",
+      "topic_key": "Data Science::Statistics",
+      "difficulty": "Hard",
+      "question": "If two variables show Pearson correlation $r = 0.89$, what can you validly conclude?",
+      "options": [
+        "Variable X directly causes Variable Y",
+        "There is a strong positive linear association between X and Y",
+        "There is no relationship",
+        "99% of variance is caused by X"
+      ],
+      "correct_index": 1,
+      "explanation": "Pearson's $r$ quantifies linear association only; confounding variables or reverse causality prevent concluding causation without experimental design."
+    },
+    {
+      "id": "Q-DS-STA-04",
+      "subject": "Data Science",
+      "topic": "Statistics",
+      "topic_key": "Data Science::Statistics",
+      "difficulty": "Medium",
+      "question": "In hypothesis testing, if $p = 0.012$ and significance threshold $\\alpha = 0.05$, what is the standard decision?",
+      "options": [
+        "Fail to reject the null hypothesis",
+        "Reject the null hypothesis",
+        "Accept the null hypothesis as 100% true",
+        "Increase alpha to 0.5"
+      ],
+      "correct_index": 1,
+      "explanation": "Since $p < \\alpha$ ($0.012 < 0.05$), the observed result is statistically significant at the 5% level, so we reject $H_0$."
+    },
+    {
+      "id": "Q-DS-ML-01",
+      "subject": "Data Science",
+      "topic": "Machine Learning",
+      "topic_key": "Data Science::Machine Learning",
+      "difficulty": "Easy",
+      "question": "What is overfitting in Machine Learning?",
+      "options": [
+        "A model performs poorly on both training and test data",
+        "A model memorizes training noise, scoring high on training data but poorly on unseen test data",
+        "Training a model on too few features",
+        "Using unsupervised learning on labeled data"
+      ],
+      "correct_index": 1,
+      "explanation": "Overfitting happens when model capacity captures noise in the training sample instead of generalizable patterns."
+    },
+    {
+      "id": "Q-DS-ML-02",
+      "subject": "Data Science",
+      "topic": "Machine Learning",
+      "topic_key": "Data Science::Machine Learning",
+      "difficulty": "Medium",
+      "question": "Why should feature scaling (like `StandardScaler`) be fit ONLY on `X_train` before transforming `X_test`?",
+      "options": [
+        "To make training slower",
+        "To prevent data leakage from test statistics into training",
+        "Because `X_test` has no column names",
+        "Scikit-learn raises an error otherwise"
+      ],
+      "correct_index": 1,
+      "explanation": "Fitting a scaler on the full dataset leaks test-set mean/variance into the training pipeline, inflating evaluation metrics."
+    },
+    {
+      "id": "Q-DS-ML-03",
+      "subject": "Data Science",
+      "topic": "Machine Learning",
+      "topic_key": "Data Science::Machine Learning",
+      "difficulty": "Hard",
+      "question": "Which technique directly penalizes large model weights to reduce variance and combat overfitting?",
+      "options": [
+        "Increasing polynomial degree",
+        "L1/L2 Regularization (Lasso / Ridge)",
+        "Removing the validation split",
+        "Training for more epochs without early stopping"
+      ],
+      "correct_index": 1,
+      "explanation": "L1 and L2 penalties constrain coefficient magnitudes, trading slight bias for substantially lower variance."
+    },
+    {
+      "id": "Q-DS-ML-04",
+      "subject": "Data Science",
+      "topic": "Machine Learning",
+      "topic_key": "Data Science::Machine Learning",
+      "difficulty": "Medium",
+      "question": "In TF-IDF vectorization, why does a word appearing in 95% of all documents receive a low weight?",
+      "options": [
+        "Its Inverse Document Frequency (IDF) is near zero because it carries little discriminative power",
+        "TF-IDF deletes words longer than 5 letters",
+        "Cosine similarity ignores frequent words automatically",
+        "Stemming converts it to zero"
+      ],
+      "correct_index": 0,
+      "explanation": "$\\text{IDF}(t) = \\log\\frac{N}{df(t)}$ shrinks toward 0 for ubiquitous terms, highlighting rare topic-specific keywords."
+    },
+    {
+      "id": "Q-DS-DL-01",
+      "subject": "Data Science",
+      "topic": "Deep Learning",
+      "topic_key": "Data Science::Deep Learning",
+      "difficulty": "Easy",
+      "question": "What does the ReLU activation function compute for an input $z$?",
+      "options": [
+        "1 / (1 + exp(-z))",
+        "max(0, z)",
+        "z^2",
+        "tanh(z)"
+      ],
+      "correct_index": 1,
+      "explanation": "Rectified Linear Unit outputs $z$ when positive and $0$ otherwise: $\\text{ReLU}(z) = \\max(0, z)$."
+    },
+    {
+      "id": "Q-DS-DL-02",
+      "subject": "Data Science",
+      "topic": "Deep Learning",
+      "topic_key": "Data Science::Deep Learning",
+      "difficulty": "Medium",
+      "question": "Which algorithm uses the calculus chain rule to propagate output loss gradients backward through network layers?",
+      "options": [
+        "K-Means",
+        "Backpropagation",
+        "PCA",
+        "Random Forest"
+      ],
+      "correct_index": 1,
+      "explanation": "Backpropagation computes $\\partial L / \\partial W$ layer by layer from output to input via the chain rule."
+    },
+    {
+      "id": "Q-DS-DL-03",
+      "subject": "Data Science",
+      "topic": "Deep Learning",
+      "topic_key": "Data Science::Deep Learning",
+      "difficulty": "Hard",
+      "question": "In multi-class classification, why is `softmax` applied to the final layer logits?",
+      "options": [
+        "To sort class names alphabetically",
+        "To convert raw logits into a valid probability distribution summing to 1",
+        "To eliminate the learning rate",
+        "To normalize input images to [-1, 1]"
+      ],
+      "correct_index": 1,
+      "explanation": "Softmax exponentiates and normalizes logits so every class probability is in $(0, 1)$ and all sum to 1."
+    },
+    {
+      "id": "Q-DS-DL-04",
+      "subject": "Data Science",
+      "topic": "Deep Learning",
+      "topic_key": "Data Science::Deep Learning",
+      "difficulty": "Medium",
+      "question": "What regularization technique randomly zeroes a fraction of neuron activations during training?",
+      "options": [
+        "Batch sizing",
+        "Dropout",
+        "Pooling",
+        "Tokenization"
+      ],
+      "correct_index": 1,
+      "explanation": "Dropout prevents co-adaptation of neurons and acts like training an ensemble of sub-networks."
+    },
+    {
+      "id": "Q-MA-ALG-01",
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "topic_key": "Mathematics::Algebra",
+      "difficulty": "Easy",
+      "question": "Solve for $x$: $3x - 7 = 14$.",
+      "options": [
+        "x = 5",
+        "x = 7",
+        "x = 21",
+        "x = 3"
+      ],
+      "correct_index": 1,
+      "explanation": "Add 7 to both sides to get $3x = 21$, then divide by 3 to obtain $x = 7$."
+    },
+    {
+      "id": "Q-MA-ALG-02",
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "topic_key": "Mathematics::Algebra",
+      "difficulty": "Medium",
+      "question": "For quadratic $x^2 - 6x + 9 = 0$, what does the discriminant $b^2 - 4ac = 0$ tell us?",
+      "options": [
+        "Two distinct complex roots",
+        "Exactly one repeated real root",
+        "No solutions exist",
+        "Two distinct positive roots"
+      ],
+      "correct_index": 1,
+      "explanation": "When $D = b^2 - 4ac = 0$, the parabola touches the x-axis at a single repeated root ($x = 3$)."
+    },
+    {
+      "id": "Q-MA-ALG-03",
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "topic_key": "Mathematics::Algebra",
+      "difficulty": "Hard",
+      "question": "Simplify $\\log_2(32) - \\log_2(4)$.",
+      "options": [
+        "3",
+        "8",
+        "28",
+        "4"
+      ],
+      "correct_index": 0,
+      "explanation": "$\\log_2(32) = 5$ and $\\log_2(4) = 2$, so $5 - 2 = 3$ (equivalently $\\log_2(32/4) = \\log_2(8) = 3$)."
+    },
+    {
+      "id": "Q-MA-ALG-04",
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "topic_key": "Mathematics::Algebra",
+      "difficulty": "Medium",
+      "question": "What are the factored roots of $x^2 - 5x + 6 = 0$?",
+      "options": [
+        "x = -2, -3",
+        "x = 2, 3",
+        "x = 1, 6",
+        "x = -1, 6"
+      ],
+      "correct_index": 1,
+      "explanation": "$(x - 2)(x - 3) = 0$ gives roots $x = 2$ and $x = 3$."
+    },
+    {
+      "id": "Q-MA-CAL-01",
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "topic_key": "Mathematics::Calculus",
+      "difficulty": "Easy",
+      "question": "What is the derivative of $f(x) = 4x^3$ with respect to $x$?",
+      "options": [
+        "4x^2",
+        "12x^2",
+        "12x^3",
+        "x^4"
+      ],
+      "correct_index": 1,
+      "explanation": "By the power rule $\\frac{d}{dx}(cx^n) = cnx^{n-1}$, we get $4 \\cdot 3 x^2 = 12x^2$."
+    },
+    {
+      "id": "Q-MA-CAL-02",
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "topic_key": "Mathematics::Calculus",
+      "difficulty": "Medium",
+      "question": "Geometrically, what does the derivative $f'(a)$ represent at point $x = a$?",
+      "options": [
+        "Area under the curve from 0 to a",
+        "Slope of the tangent line to the curve at x = a",
+        "Maximum y-value of the function",
+        "y-intercept of the curve"
+      ],
+      "correct_index": 1,
+      "explanation": "The derivative at $x = a$ is the instantaneous rate of change, equal to the tangent slope."
+    },
+    {
+      "id": "Q-MA-CAL-03",
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "topic_key": "Mathematics::Calculus",
+      "difficulty": "Hard",
+      "question": "Using the chain rule, find $\\frac{d}{dx}[(3x - 1)^4]$.",
+      "options": [
+        "4(3x - 1)^3",
+        "12(3x - 1)^3",
+        "3(3x - 1)^4",
+        "12(3x - 1)^4"
+      ],
+      "correct_index": 1,
+      "explanation": "Differentiate outer power $4(3x-1)^3$ and multiply by inner derivative $3$, yielding $12(3x-1)^3$."
+    },
+    {
+      "id": "Q-MA-CAL-04",
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "topic_key": "Mathematics::Calculus",
+      "difficulty": "Medium",
+      "question": "At a smooth local minimum of $f(x)$, which condition must hold?",
+      "options": [
+        "f'(x) = 0 and f''(x) > 0",
+        "f'(x) > 0 and f''(x) = 0",
+        "f'(x) < 0 and f''(x) < 0",
+        "f(x) = 0"
+      ],
+      "correct_index": 0,
+      "explanation": "First derivative equals 0 (horizontal tangent) and positive second derivative indicates upward concavity."
+    },
+    {
+      "id": "Q-MA-STA-01",
+      "subject": "Mathematics",
+      "topic": "Statistics",
+      "topic_key": "Mathematics::Statistics",
+      "difficulty": "Easy",
+      "question": "In a normal distribution, approximately what percentage of observations lie within $\\mu \\pm 1\\sigma$?",
+      "options": [
+        "50%",
+        "68%",
+        "95%",
+        "99.7%"
+      ],
+      "correct_index": 1,
+      "explanation": "The 68-95-99.7 empirical rule states ~68% of data falls within 1 standard deviation of the mean."
+    },
+    {
+      "id": "Q-MA-STA-02",
+      "subject": "Mathematics",
+      "topic": "Statistics",
+      "topic_key": "Mathematics::Statistics",
+      "difficulty": "Medium",
+      "question": "Why do we divide by $n - 1$ instead of $n$ when calculating sample variance?",
+      "options": [
+        "To make numbers larger",
+        "Bessel's correction removes downward bias when estimating population variance from a sample",
+        "Division by n is undefined",
+        "It converts variance into standard error"
+      ],
+      "correct_index": 1,
+      "explanation": "Using the sample mean consumes 1 degree of freedom; dividing by $n - 1$ makes $s^2$ an unbiased estimator of $\\sigma^2$."
+    },
+    {
+      "id": "Q-MA-STA-03",
+      "subject": "Mathematics",
+      "topic": "Statistics",
+      "topic_key": "Mathematics::Statistics",
+      "difficulty": "Hard",
+      "question": "What does the Central Limit Theorem (CLT) state as sample size $n$ becomes large?",
+      "options": [
+        "The population becomes normal",
+        "The sampling distribution of the sample mean approaches a normal distribution regardless of population shape",
+        "Standard error increases with sqrt(n)",
+        "Sample variance drops to zero"
+      ],
+      "correct_index": 1,
+      "explanation": "CLT guarantees $\\bar{X} \\approx \\mathcal{N}(\\mu, \\sigma^2 / n)$ for sufficiently large $n$ with finite variance."
+    },
+    {
+      "id": "Q-MA-STA-04",
+      "subject": "Mathematics",
+      "topic": "Statistics",
+      "topic_key": "Mathematics::Statistics",
+      "difficulty": "Medium",
+      "question": "If a fair die has expected value $E[X] = 3.5$, what is $E[2X + 1]$?",
+      "options": [
+        "7.0",
+        "8.0",
+        "4.5",
+        "6.0"
+      ],
+      "correct_index": 1,
+      "explanation": "By linearity of expectation, $E[2X + 1] = 2E[X] + 1 = 2(3.5) + 1 = 8.0$."
+    },
+    {
+      "id": "Q-MA-LIN-01",
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "topic_key": "Mathematics::Linear Algebra",
+      "difficulty": "Easy",
+      "question": "Compute the dot product of vectors $\\mathbf{u} = [2, 3]$ and $\\mathbf{v} = [4, -1]$.",
+      "options": [
+        "5",
+        "11",
+        "8",
+        "-5"
+      ],
+      "correct_index": 0,
+      "explanation": "$\\mathbf{u} \\cdot \\mathbf{v} = (2)(4) + (3)(-1) = 8 - 3 = 5$."
+    },
+    {
+      "id": "Q-MA-LIN-02",
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "topic_key": "Mathematics::Linear Algebra",
+      "difficulty": "Medium",
+      "question": "If matrix $A$ has shape $3 \\times 4$ and matrix $B$ has shape $4 \\times 2$, what is the shape of $AB$?",
+      "options": [
+        "4 x 4",
+        "3 x 2",
+        "2 x 3",
+        "Multiplication is undefined"
+      ],
+      "correct_index": 1,
+      "explanation": "Inner dimensions match ($4 = 4$), and outer dimensions give the product shape $3 \\times 2$."
+    },
+    {
+      "id": "Q-MA-LIN-03",
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "topic_key": "Mathematics::Linear Algebra",
+      "difficulty": "Hard",
+      "question": "What does $A\\mathbf{v} = \\lambda\\mathbf{v}$ ($\\mathbf{v} \\neq 0$) define?",
+      "options": [
+        "Matrix inversion",
+        "Eigenvector v and eigenvalue lambda of A",
+        "Orthogonal projection onto 0",
+        "Determinant expansion"
+      ],
+      "correct_index": 1,
+      "explanation": "An eigenvector $\\mathbf{v}$ only gets scaled by $\\lambda$ under linear transformation $A$."
+    },
+    {
+      "id": "Q-MA-LIN-04",
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "topic_key": "Mathematics::Linear Algebra",
+      "difficulty": "Medium",
+      "question": "When are two non-zero vectors orthogonal (perpendicular)?",
+      "options": [
+        "When their dot product equals 1",
+        "When their dot product equals 0",
+        "When their norms are equal",
+        "When their cosine similarity equals -1"
+      ],
+      "correct_index": 1,
+      "explanation": "Since $\\mathbf{u} \\cdot \\mathbf{v} = \\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\cos(90^\\circ) = 0$, orthogonal vectors always have dot product 0."
+    },
+    {
+      "id": "Q-MA-PRB-01",
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "topic_key": "Mathematics::Probability",
+      "difficulty": "Easy",
+      "question": "A bag contains 3 red and 7 blue marbles. What is the probability of drawing a red marble?",
+      "options": [
+        "0.3",
+        "0.7",
+        "3/7",
+        "0.5"
+      ],
+      "correct_index": 0,
+      "explanation": "There are 3 favorable outcomes out of $3 + 7 = 10$ equally likely marbles: $3/10 = 0.3$."
+    },
+    {
+      "id": "Q-MA-PRB-02",
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "topic_key": "Mathematics::Probability",
+      "difficulty": "Medium",
+      "question": "If events $A$ and $B$ are independent with $P(A) = 0.4$ and $P(B) = 0.5$, what is $P(A \\cap B)$?",
+      "options": [
+        "0.9",
+        "0.2",
+        "0.1",
+        "0.8"
+      ],
+      "correct_index": 1,
+      "explanation": "For independent events, $P(A \\cap B) = P(A) \\cdot P(B) = 0.4 \\times 0.5 = 0.2$."
+    },
+    {
+      "id": "Q-MA-PRB-03",
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "topic_key": "Mathematics::Probability",
+      "difficulty": "Hard",
+      "question": "In Bayes' theorem $P(A|B) = \\frac{P(B|A)P(A)}{P(B)}$, what is $P(A)$ called?",
+      "options": [
+        "Likelihood",
+        "Prior probability",
+        "Posterior probability",
+        "Marginal evidence"
+      ],
+      "correct_index": 1,
+      "explanation": "$P(A)$ is the prior probability before observing evidence $B$; $P(A|B)$ is the posterior."
+    },
+    {
+      "id": "Q-MA-PRB-04",
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "topic_key": "Mathematics::Probability",
+      "difficulty": "Medium",
+      "question": "Two fair dice are rolled. How many total outcomes exist in the sample space?",
+      "options": [
+        "12",
+        "24",
+        "36",
+        "18"
+      ],
+      "correct_index": 2,
+      "explanation": "Each die has 6 outcomes, giving $6 \\times 6 = 36$ ordered pairs."
+    },
+    {
+      "id": "Q-WD-HTM-01",
+      "subject": "Web Development",
+      "topic": "HTML and CSS",
+      "topic_key": "Web Development::HTML and CSS",
+      "difficulty": "Easy",
+      "question": "Which HTML5 element semantically represents primary site navigation links?",
+      "options": [
+        "<div class='links'>",
+        "<nav>",
+        "<section>",
+        "<header-links>"
+      ],
+      "correct_index": 1,
+      "explanation": "`<nav>` conveys navigation landmarks to assistive technologies and search engines."
+    },
+    {
+      "id": "Q-WD-HTM-02",
+      "subject": "Web Development",
+      "topic": "HTML and CSS",
+      "topic_key": "Web Development::HTML and CSS",
+      "difficulty": "Medium",
+      "question": "In the CSS Box Model, what is the correct order from innermost to outermost?",
+      "options": [
+        "margin -> border -> padding -> content",
+        "content -> padding -> border -> margin",
+        "content -> border -> padding -> margin",
+        "padding -> content -> margin -> border"
+      ],
+      "correct_index": 1,
+      "explanation": "Content sits inside padding, wrapped by border, separated from neighboring elements by margin."
+    },
+    {
+      "id": "Q-WD-HTM-03",
+      "subject": "Web Development",
+      "topic": "HTML and CSS",
+      "topic_key": "Web Development::HTML and CSS",
+      "difficulty": "Hard",
+      "question": "What does `grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));` achieve?",
+      "options": [
+        "Fixes columns at exactly 250px on all screens",
+        "Automatically wraps responsive columns >=250px wide to fill available space",
+        "Hides columns on mobile",
+        "Centers text vertically"
+      ],
+      "correct_index": 1,
+      "explanation": "`auto-fit` + `minmax` creates an intrinsically responsive grid without explicit media-query breakpoints."
+    },
+    {
+      "id": "Q-WD-HTM-04",
+      "subject": "Web Development",
+      "topic": "HTML and CSS",
+      "topic_key": "Web Development::HTML and CSS",
+      "difficulty": "Easy",
+      "question": "Which CSS property activates a Flexbox container?",
+      "options": [
+        "position: flex;",
+        "display: flex;",
+        "layout: flexbox;",
+        "flex: container;"
+      ],
+      "correct_index": 1,
+      "explanation": "`display: flex;` turns an element into a flex container for its direct children."
+    },
+    {
+      "id": "Q-WD-JS-01",
+      "subject": "Web Development",
+      "topic": "JavaScript",
+      "topic_key": "Web Development::JavaScript",
+      "difficulty": "Easy",
+      "question": "Which keyword declares a block-scoped variable that cannot be reassigned?",
+      "options": [
+        "var",
+        "let",
+        "const",
+        "static"
+      ],
+      "correct_index": 2,
+      "explanation": "`const` is block-scoped and prevents reassignment of the binding."
+    },
+    {
+      "id": "Q-WD-JS-02",
+      "subject": "Web Development",
+      "topic": "JavaScript",
+      "topic_key": "Web Development::JavaScript",
+      "difficulty": "Medium",
+      "question": "What does the `await` keyword do inside an `async` function?",
+      "options": [
+        "Blocks the entire browser UI thread",
+        "Pauses execution of that async function until the Promise settles",
+        "Converts JSON to XML",
+        "Loops indefinitely"
+      ],
+      "correct_index": 1,
+      "explanation": "`await` suspends the async function cleanly while allowing the JavaScript event loop to process other events."
+    },
+    {
+      "id": "Q-WD-JS-03",
+      "subject": "Web Development",
+      "topic": "JavaScript",
+      "topic_key": "Web Development::JavaScript",
+      "difficulty": "Hard",
+      "question": "What is a JavaScript closure?",
+      "options": [
+        "A syntax error at the end of a file",
+        "A function bundled together with lexical access to its outer enclosing scope variables",
+        "Closing a WebSocket connection",
+        "A try/finally block"
+      ],
+      "correct_index": 1,
+      "explanation": "A closure retains references to variables from its defining scope even after the outer function has returned."
+    },
+    {
+      "id": "Q-WD-JS-04",
+      "subject": "Web Development",
+      "topic": "JavaScript",
+      "topic_key": "Web Development::JavaScript",
+      "difficulty": "Medium",
+      "question": "Which array method creates a new array containing only elements that pass a predicate function?",
+      "options": [
+        ".map()",
+        ".filter()",
+        ".reduce()",
+        ".forEach()"
+      ],
+      "correct_index": 1,
+      "explanation": "`.filter(fn)` returns a new array of elements for which `fn(el)` returns truthy."
+    },
+    {
+      "id": "Q-WD-RCT-01",
+      "subject": "Web Development",
+      "topic": "React",
+      "topic_key": "Web Development::React",
+      "difficulty": "Easy",
+      "question": "In React, how are inputs passed from a parent component down to a child component?",
+      "options": [
+        "Via props",
+        "Via SQL",
+        "Via CSS variables",
+        "Via window.localStorage only"
+      ],
+      "correct_index": 0,
+      "explanation": "Props flow read-only from parent components down to children."
+    },
+    {
+      "id": "Q-WD-RCT-02",
+      "subject": "Web Development",
+      "topic": "React",
+      "topic_key": "Web Development::React",
+      "difficulty": "Medium",
+      "question": "When `useEffect(() => { ... }, [])` has an empty dependency array `[]`, when does it run?",
+      "options": [
+        "After every single render",
+        "Only once after the component mounts (and cleanup on unmount)",
+        "Never",
+        "Only when props change"
+      ],
+      "correct_index": 1,
+      "explanation": "An empty dependency array tells React the effect depends on no reactive values, so it runs on mount only."
+    },
+    {
+      "id": "Q-WD-RCT-03",
+      "subject": "Web Development",
+      "topic": "React",
+      "topic_key": "Web Development::React",
+      "difficulty": "Hard",
+      "question": "Why does React require a unique, stable `key` prop when rendering lists of components?",
+      "options": [
+        "To encrypt component props",
+        "To identify which items changed, moved, or were removed during Virtual DOM reconciliation",
+        "To style odd and even rows",
+        "To bypass JSX compilation"
+      ],
+      "correct_index": 1,
+      "explanation": "Stable keys allow React's diffing algorithm to preserve element state and perform minimal DOM updates."
+    },
+    {
+      "id": "Q-WD-RCT-04",
+      "subject": "Web Development",
+      "topic": "React",
+      "topic_key": "Web Development::React",
+      "difficulty": "Medium",
+      "question": "Which hook manages local mutable state inside a functional React component?",
+      "options": [
+        "useMemo",
+        "useState",
+        "useRefOnly",
+        "useRoute"
+      ],
+      "correct_index": 1,
+      "explanation": "`useState(initial)` returns `[value, setValue]` to trigger re-renders when state updates."
+    },
+    {
+      "id": "Q-WD-NOD-01",
+      "subject": "Web Development",
+      "topic": "Node.js",
+      "topic_key": "Web Development::Node.js",
+      "difficulty": "Easy",
+      "question": "Which JavaScript engine powers Node.js?",
+      "options": [
+        "SpiderMonkey",
+        "V8",
+        "Chakra",
+        "JavaScriptCore"
+      ],
+      "correct_index": 1,
+      "explanation": "Node.js embeds Google's V8 engine alongside libuv for asynchronous I/O."
+    },
+    {
+      "id": "Q-WD-NOD-02",
+      "subject": "Web Development",
+      "topic": "Node.js",
+      "topic_key": "Web Development::Node.js",
+      "difficulty": "Medium",
+      "question": "In Express middleware `function auth(req, res, next)`, what happens if you forget to call `next()` and send no response?",
+      "options": [
+        "Express automatically sends 200 OK",
+        "The client request hangs until timeout",
+        "Node restarts the server",
+        "Express retries 3 times"
+      ],
+      "correct_index": 1,
+      "explanation": "Middleware must either terminate the request-response cycle (`res.send/json`) or pass control via `next()`."
+    },
+    {
+      "id": "Q-WD-NOD-03",
+      "subject": "Web Development",
+      "topic": "Node.js",
+      "topic_key": "Web Development::Node.js",
+      "difficulty": "Hard",
+      "question": "Why should CPU-blocking synchronous operations like `fs.readFileSync` be avoided inside Express request handlers?",
+      "options": [
+        "They delete files on Windows",
+        "They block the single-threaded event loop, stalling all concurrent user requests",
+        "They only work with XML",
+        "They disable HTTPS"
+      ],
+      "correct_index": 1,
+      "explanation": "Because Node.js handles requests on a single main event-loop thread, synchronous I/O stalls all concurrent traffic."
+    },
+    {
+      "id": "Q-WD-NOD-04",
+      "subject": "Web Development",
+      "topic": "Node.js",
+      "topic_key": "Web Development::Node.js",
+      "difficulty": "Medium",
+      "question": "Which HTTP status code appropriately indicates that a new resource was created via a `POST` request?",
+      "options": [
+        "200",
+        "201",
+        "304",
+        "404"
+      ],
+      "correct_index": 1,
+      "explanation": "`201 Created` signals successful resource creation."
+    },
+    {
+      "id": "Q-WD-DB-01",
+      "subject": "Web Development",
+      "topic": "Databases",
+      "topic_key": "Web Development::Databases",
+      "difficulty": "Easy",
+      "question": "What does a PRIMARY KEY constraint guarantee in a relational table?",
+      "options": [
+        "Values can repeat freely",
+        "Each row is uniquely identified and non-NULL",
+        "The table is stored in plain CSV",
+        "All columns become strings"
+      ],
+      "correct_index": 1,
+      "explanation": "A primary key uniquely identifies each record and cannot contain NULL values."
+    },
+    {
+      "id": "Q-WD-DB-02",
+      "subject": "Web Development",
+      "topic": "Databases",
+      "topic_key": "Web Development::Databases",
+      "difficulty": "Medium",
+      "question": "In ACID transactions, what does Atomicity ensure?",
+      "options": [
+        "Queries run in parallel",
+        "All operations in a transaction succeed together or roll back completely",
+        "Indexes fit in RAM",
+        "Tables never require backups"
+      ],
+      "correct_index": 1,
+      "explanation": "Atomicity prevents partial updates ('all-or-nothing' execution)."
+    },
+    {
+      "id": "Q-WD-DB-03",
+      "subject": "Web Development",
+      "topic": "Databases",
+      "topic_key": "Web Development::Databases",
+      "difficulty": "Hard",
+      "question": "What is the primary trade-off of adding multiple B-tree indexes to a heavily written database table?",
+      "options": [
+        "Reads slow down",
+        "Reads speed up, but `INSERT`/`UPDATE`/`DELETE` operations become slower because indexes must also be updated",
+        "Primary keys stop working",
+        "SQL joins become impossible"
+      ],
+      "correct_index": 1,
+      "explanation": "Indexes accelerate `SELECT` lookups from $O(N)$ to $O(\\log N)$ at the expense of extra storage and write overhead."
+    },
+    {
+      "id": "Q-WD-DB-04",
+      "subject": "Web Development",
+      "topic": "Databases",
+      "topic_key": "Web Development::Databases",
+      "difficulty": "Medium",
+      "question": "Which SQL clause filters grouped aggregate results after `GROUP BY`?",
+      "options": [
+        "WHERE",
+        "HAVING",
+        "ORDER BY",
+        "DISTINCT"
+      ],
+      "correct_index": 1,
+      "explanation": "`WHERE` filters rows before grouping; `HAVING` filters groups after aggregation."
+    }
+  ]
+}
